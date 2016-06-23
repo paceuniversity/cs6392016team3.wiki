@@ -45,8 +45,11 @@ The solutions:
 ## What technologies, APIs will you be using to develop this solution? Provide links and explanations.
 
 YouTube API, for embedding videos about the developers, applications and tutorials: https://developers.google.com/youtube/
+
 Facebook API, for integrating the AppDock experience with user Facebooks: https://developers.facebook.com/
+
 Disqus API, for comments and user interactions: https://disqus.com/api/docs/posts/create/
+
 Google Forms: to gather information about the users and provide meaningful updates: https://www.google.com/forms/about/
  
 
