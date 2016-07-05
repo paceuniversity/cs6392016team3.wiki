@@ -41,6 +41,7 @@ The solutions:
 * Backwards compatible with other Android OS 
 * Localized languages
 * Expose users to apps native to their area
+* Help users become familiarized with the android ecosystem
  
 ## What technologies, APIs will you be using to develop this solution? Provide links and explanations.
 
