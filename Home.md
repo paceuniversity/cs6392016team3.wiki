@@ -17,6 +17,10 @@ AppDock will serve as an educational resource and an outreach space for mobile l
 Features will include:
  
 * Video tutorials on application installation
+    -creation of Google accounts
+    -the download and install process
+    -Proper use of an app
+
 * Wide collection of suggested applications for users to download
 * Video biographies and profiles on local developers
 * Facebook integration
@@ -42,14 +46,14 @@ The solutions:
 * Localized languages
 * Expose users to apps native to their area
 * Help users become familiarized with the android ecosystem
+
+On a side note there will also be a hardware issue.  Since different android version provide different experiences, the AppDock app will have to run and be optimized for specific models of tablets and smartphones.  Unlike other apps, we want to provide the best experience and in order to so this will eventually be optimized for specific hardware.
  
 ## What technologies, APIs will you be using to develop this solution? Provide links and explanations.
 
 YouTube API, for embedding videos about the developers, applications and tutorials: https://developers.google.com/youtube/
 
 Facebook API, for integrating the AppDock experience with user Facebooks: https://developers.facebook.com/
-
-Disqus API, for comments and user interactions: https://disqus.com/api/docs/posts/create/
 
 Google Forms: to gather information about the users and provide meaningful updates: https://www.google.com/forms/about/
  
