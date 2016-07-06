@@ -17,9 +17,9 @@ AppDock will serve as an educational resource and an outreach space for mobile l
 Features will include:
  
 * Video tutorials on application installation
-    -creation of Google accounts
-    -the download and install process
-    -Proper use of an app
+    * creation of Google accounts
+    * the download and install process
+    * Proper use of an app
 
 * Wide collection of suggested applications for users to download
 * Video biographies and profiles on local developers
