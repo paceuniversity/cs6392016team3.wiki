@@ -56,5 +56,11 @@ YouTube API, for embedding videos about the developers, applications and tutoria
 Facebook API, for integrating the AppDock experience with user Facebooks: https://developers.facebook.com/
 
 Google Forms: to gather information about the users and provide meaningful updates: https://www.google.com/forms/about/
- 
+
+
+Sources Used:
+https://www.youtube.com/watch?v=GzxMtrr1AZE
+http://giphy.com/
+http://www.materialpalette.com/light-green/yellow
+
 
