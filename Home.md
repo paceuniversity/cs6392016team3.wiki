@@ -59,8 +59,8 @@ Google Forms: to gather information about the users and provide meaningful updat
 
 
 Sources Used:
-https://www.youtube.com/watch?v=GzxMtrr1AZE
-http://giphy.com/
-http://www.materialpalette.com/light-green/yellow
+* https://www.youtube.com/watch?v=GzxMtrr1AZE
+* http://giphy.com/
+* http://www.materialpalette.com/light-green/yellow
 
 
