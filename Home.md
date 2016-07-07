@@ -62,5 +62,6 @@ Sources Used:
 * https://www.youtube.com/watch?v=GzxMtrr1AZE
 * http://giphy.com/
 * http://www.materialpalette.com/light-green/yellow
+* http://www.tutorialspoint.com/android/android_fragments.htm
 
 
